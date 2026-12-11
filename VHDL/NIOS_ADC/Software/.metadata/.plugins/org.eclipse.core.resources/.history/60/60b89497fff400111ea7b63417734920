@@ -1,0 +1,31 @@
+#include <stdio.h>
+#include <unistd.h>
+#include "sys/alt_stdio.h"
+#include "system.h"
+#include "alt_types.h"
+
+#define ADC_VALUE    ((unsigned int *) ADC_DRIVER_0_BASE)         // first
+
+
+char buffer[20];
+
+int main(void)
+{
+
+    alt_putstr("Hello from Nios II!\n");
+    /* Event loop never exits. */
+    while (1) {
+
+        unsigned int read_adc = *ADC_VALUE;
+
+        // Imprime los valores
+        alt_putstr("ADC VALUE : ");
+        sprintf(buffer, "%d", read_adc);
+        alt_putstr(buffer);
+        alt_putstr("\n");
+
+        usleep(1000000); // 1s
+    }
+
+    return 0;
+}

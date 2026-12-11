@@ -1,0 +1,19 @@
+02:30:32 **** Incremental Build of configuration Nios II for project adc_added ****
+make all 
+Info: Building ../adc_added_bsp/
+C:/intelFPGA_lite/18.1/nios2eds/bin/gnu/H-x86_64-mingw32/bin/make --no-print-directory -C ../adc_added_bsp/
+[BSP build complete]
+Info: Compiling hello_world.c to obj/default/hello_world.o
+nios2-elf-gcc -xc -MP -MMD -c -I../adc_added_bsp//HAL/inc -I../adc_added_bsp/ -I../adc_added_bsp//drivers/inc  -pipe -D__hal__ -DALT_NO_C_PLUS_PLUS -DALT_NO_INSTRUCTION_EMULATION -DSMALL_C_LIB -DALT_SINGLE_THREADED    -O0 -g -Wall   -mno-hw-div -mno-hw-mul -mno-hw-mulx -mgpopt=global  -o obj/default/hello_world.o hello_world.c
+Info: Linking adc_added.elf
+nios2-elf-g++  -T'../adc_added_bsp//linker.x' -msys-crt0='../adc_added_bsp//obj/HAL/src/crt0.o' -msys-lib=hal_bsp -L../adc_added_bsp/  -msmallc  -Wl,-Map=adc_added.map   -O0 -g -Wall   -mno-hw-div -mno-hw-mul -mno-hw-mulx -mgpopt=global  -o adc_added.elf obj/default/hello_world.o -lm -msys-lib=m
+nios2-elf-insert adc_added.elf --thread_model hal --cpu_name nios2_gen2_0 --qsys true --simulation_enabled false --id 0 --sidp 0x21010 --timestamp 1796948831 --stderr_dev jtag_uart_0 --stdin_dev jtag_uart_0 --stdout_dev jtag_uart_0 --sopc_system_name nios_adc --quartus_project_dir "C:/Users/admin/Desktop/FPGA/NIOS_ADC" --jdi ../..//output_files/nios_adc.jdi --sopcinfo C:/Users/admin/Desktop/FPGA/NIOS_ADC/Software/adc_added_bsp/../../nios_adc.sopcinfo
+Picked up _JAVA_OPTIONS: -Xmx1024M
+Info: (adc_added.elf) 25 KBytes program size (code + initialized data).
+Info:                 9196 Bytes free for stack + heap.
+Info: Creating adc_added.objdump
+nios2-elf-objdump --disassemble --syms --all-header --source adc_added.elf >adc_added.objdump
+[adc_added build complete]
+
+02:30:36 Build Finished (took 4s.251ms)
+

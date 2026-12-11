@@ -1,0 +1,6 @@
+01:35:11 **** Clean-only build of configuration Nios II for project adc_added_bsp ****
+make clean 
+[BSP clean complete]
+
+01:35:14 Build Finished (took 3s.282ms)
+

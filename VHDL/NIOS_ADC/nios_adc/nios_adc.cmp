@@ -1,0 +1,12 @@
+	component nios_adc is
+		port (
+			adc_driver_0_adc_clk_adc_clk   : out std_logic;                            -- adc_clk
+			adc_driver_0_adc_cs_n_adc_cs_n : out std_logic;                            -- adc_cs_n
+			adc_driver_0_adc_dout_adc_dout : in  std_logic                     := 'X'; -- adc_dout
+			adc_driver_0_data_out_data_out : out std_logic_vector(11 downto 0);        -- data_out
+			adc_driver_0_rxif_rxif         : out std_logic;                            -- rxif
+			clk_clk                        : in  std_logic                     := 'X'; -- clk
+			reset_reset_n                  : in  std_logic                     := 'X'  -- reset_n
+		);
+	end component nios_adc;
+
