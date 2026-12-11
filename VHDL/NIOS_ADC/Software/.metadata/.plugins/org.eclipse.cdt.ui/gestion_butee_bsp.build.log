@@ -1,0 +1,6 @@
+11:14:49 **** Clean-only build of configuration Nios II for project gestion_butee_bsp ****
+make clean 
+[BSP clean complete]
+
+11:14:54 Build Finished (took 5s.304ms)
+
